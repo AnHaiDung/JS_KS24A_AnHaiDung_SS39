@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "name": "a",
+      "price": "36",
+      "description": "duing tau",
+      "imageUrl": "https://res.cloudinary.com/dzpyhb4rc/image/upload/v1759227250/i8vc5ge0y6uk7ish1rj9.png",
+      "id": 1
+    }
+  ]
+}
